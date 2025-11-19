@@ -1,0 +1,24 @@
+MONOCYCLE PROCESSOR INSTRUCTIONS
+
+Necessary to generate .bin files:
+	https://github.com/ehmcruz/arq-sim-assembler
+
+---
+
+Add the ".bin" file in the path "./binaries"
+
+---
+
+Compile the code: 
+	g++ main.cpp Processor.cpp -o monocycle_emulator
+
+---
+
+Default mode (Just Trace):
+	./monocycle_emulator example.bin
+
+Human mode (Just Out of Program):
+	./monocycle_emulator example.bin --human
+
+If logging:
+	./monocycle_emulator print.bin --log example.txt

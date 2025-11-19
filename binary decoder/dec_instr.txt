@@ -1,0 +1,15 @@
+BINARY DECODER ASSEMBLY INSTRUCTIONS
+
+Add the ".bin" file in the same folder as the decoder files
+
+---
+
+Compile the code: 
+	g++ main.cpp Decoder.cpp -o Decoder
+
+---
+
+To decode:
+	./decoder example.bin
+
+A ".txt" file will be generated as output
